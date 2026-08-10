@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(npx --yes playwright install chromium --with-deps)",
+      "Bash(node smoke-test.cjs)",
+      "Bash(npm install *)",
+      "Bash(node smoke-test-2.cjs)",
+      "Bash(node smoke-test-3.cjs)",
+      "Bash(rm -f smoke-test.cjs smoke-test-2.cjs smoke-test-3.cjs shot-*.png)",
+      "Bash(npm uninstall *)",
+      "Bash(lsof -ti:5183 -sTCP:LISTEN)",
+      "Bash(xargs -r kill)",
+      "Bash(taskkill //PID 13916 //F)"
+    ]
+  }
+}
